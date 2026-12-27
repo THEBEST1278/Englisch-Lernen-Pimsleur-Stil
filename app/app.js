@@ -1274,7 +1274,7 @@
         text.append(name, r);
         const dot = document.createElement('span');
         dot.className = `dot ${strength(it.id)}`;
-        dot.title = strength(it.id);
+        dot.title = STRENGTH_NAMES[strength(it.id)];
         row.append(play, glyph, text, dot);
         det.appendChild(row);
       }
@@ -2176,7 +2176,7 @@
         }
         const dot = document.createElement('span');
         dot.className = `dot ${strength(it.id)}`;
-        dot.title = strength(it.id);
+        dot.title = STRENGTH_NAMES[strength(it.id)];
         row.append(play, text, dot);
         det.appendChild(row);
       } };
@@ -2196,6 +2196,7 @@
   }
 
   // Strength of a phrase, from its review interval.
+  const STRENGTH_NAMES = { new: 'neu', learning: 'in Arbeit', known: 'bekannt', mastered: 'gemeistert' };
   function strength(id) {
     const cards = [store.items[id], store.items[id + '~r']].filter(Boolean);
     if (!cards.length) return 'new';
