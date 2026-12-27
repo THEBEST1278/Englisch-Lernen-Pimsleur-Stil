@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 952 recorded so far.
+For a woman: these are the forms a woman says. 0 of 984 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1142,3 +1142,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df06b147f7` | walk | wok | name of l (letter) |  |
 | `5382bf21e9` | Let's talk and walk. | letß tok änd wok. | example for l: Lass uns reden und laufen. |  |
 | `2d1f7e5220` | In one hour. | in wan AU-er. | example for h: In einer Stunde. |  |
+
+## Short texts
+
+| File name | English | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | OU-pen | Schilder in der Stadt: Geöffnet |  |
+| `57130ea5e8` | Closed today | klousd te-DEY | Schilder in der Stadt: Heute geschlossen |  |
+| `f83b6fe3ae` | Exit | EG-sit | Schilder in der Stadt: Ausgang |  |
+| `69358ee70a` | Bathroom | BÄ-thruhm | Schilder in der Stadt: Toilette |  |
+| `2f6c536bc2` | Pharmacy | FAHR-me-ßi | Schilder in der Stadt: Apotheke |  |
+| `920cbcc311` | Hello! My name is Sarah. | he-LOU! mai neym is ßE-re. | Sarah stellt sich vor: Hallo! Ich heiße Sarah. |  |
+| `dfe116624c` | I live in Boston. | ai liv in BAHß-ten. | Sarah stellt sich vor: Ich wohne in Boston. |  |
+| `ce8f79bd96` | I'm thirty, and I'm a teacher. | aim THÖR-ti, änd aim e TIE-tscher. | Sarah stellt sich vor: Ich bin dreißig und Lehrerin. |  |
+| `fae5cebce7` | I'm married, and I have two children. | aim ME-rid, änd ai häv tuh TSCHIL-dren. | Sarah stellt sich vor: Ich bin verheiratet und habe zwei Kinder. |  |
+| `bb78a2c15e` | Please go to the market. | plies gou tuh dhe MAHR-ket. | Die Einkaufsliste: Geh bitte zum Markt. |  |
+| `b409b83574` | We need bread, milk, and eggs. | wie nied bred, milk, änd egs. | Die Einkaufsliste: Wir brauchen Brot, Milch und Eier. |  |
+| `e493147cb5` | And a kilo of tomatoes. | änd e KI-lou av te-MEY-tous. | Die Einkaufsliste: Und ein Kilo Tomaten. |  |
+| `0dd898244f` | Don't buy fish. It's too expensive. | dount bai fisch. itß tuh ik-ßPEN-ßiv. | Die Einkaufsliste: Kauf keinen Fisch: Er ist zu teuer. |  |
+| `215fa7b6c9` | Thank you! See you tonight. | thänk juh! ßie juh te-NAIT. | Die Einkaufsliste: Danke! Bis heute Abend. |  |
+| `796d1a69b6` | Hi! I'm in Chicago now. | hai! aim in sche-KAH-gou nau. | Eine Nachricht aus Chicago: Hallo! Ich bin jetzt in Chicago. |  |
+| `2b59803014` | It's my first time here, and it's very beautiful. | itß mai förßt taim hier, änd itß VE-ri BJUH-te-fel. | Eine Nachricht aus Chicago: Ich bin zum ersten Mal hier, und es ist sehr schön. |  |
+| `1e270ea50e` | Yesterday I went to the museum. | JEß-ter-dey ai went tuh dhe mju-SIE-em. | Eine Nachricht aus Chicago: Gestern war ich im Museum. |  |
+| `1dc4a58034` | The food is very good, and it's cheap. | dhe fuhd is VE-ri gud, änd itß tschiep. | Eine Nachricht aus Chicago: Das Essen ist sehr gut, und es ist billig. |  |
+| `61bbcd8311` | It's going to rain tomorrow, so I'm staying at the hotel. | itß GOU-ing tuh reyn te-MAH-rou, ßou aim ßTEY-ing ät dhe hou-TEL. | Eine Nachricht aus Chicago: Morgen wird es regnen, also bleibe ich im Hotel. |  |
+| `bf013fb330` | I miss you! | ai miß juh! | Eine Nachricht aus Chicago: Ich vermisse dich! |  |
+| `114cd806fc` | Hello, my dear! How are you today? | he-LOU, mai dir! hau ahr juh te-DEY? | Eine Nachricht von Oma: Hallo, mein Schatz! Wie geht es dir heute? |  |
+| `448cca345d` | Your mom says you have a fever. | jor mahm ßes juh häv e FIE-ver. | Eine Nachricht von Oma: Deine Mama sagt, du hast Fieber. |  |
+| `5513ec925e` | Drink tea and sleep a lot. | drink tie änd ßliep e laht. | Eine Nachricht von Oma: Trink Tee und schlaf viel. |  |
+| `fd0cf40fff` | Don't go to work tomorrow. | dount gou tuh wörk te-MAH-rou. | Eine Nachricht von Oma: Geh morgen nicht zur Arbeit. |  |
+| `2147a25d3c` | I'm praying for you. | aim PREY-ing for juh. | Eine Nachricht von Oma: Ich bete für dich. |  |
+| `54e7ea736a` | Get well soon. God bless you! | get wel ßuhn. gahd bleß juh! | Eine Nachricht von Oma: Gute Besserung. Gott segne dich! |  |
+| `cd26944f98` | One day, Emma went to the market. | wan dey, E-me went tuh dhe MAHR-ket. | Das verlorene Portemonnaie: Eines Tages ging Emma zum Markt. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | ßA-den-li schie ßed, "wer is mai WO-let?" | Das verlorene Portemonnaie: Plötzlich sagte sie: „Wo ist mein Portemonnaie?“ |  |
+| `3866de8d65` | She was very worried. | schie wahs VE-ri WÖR-id. | Das verlorene Portemonnaie: Sie war sehr besorgt. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | e män ßed, "is dhiß jor WO-let?" | Das verlorene Portemonnaie: Ein Mann sagte: „Ist das Ihr Portemonnaie?“ |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "jeß! thänk juh!" ßed E-me. | Das verlorene Portemonnaie: „Ja! Danke!“, sagte Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | in dhe end, schie wahs HÄ-pi. "thänk gahd!" | Das verlorene Portemonnaie: Am Ende war sie glücklich. „Gott sei Dank!“ |  |

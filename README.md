@@ -68,6 +68,7 @@ app/lexicon.js          die Bedeutung jedes Wortes, für die Wortkarte
 app/letters.js          die Laute, für den Bereich Laute
 app/tones.js            die Betonungstabelle, die Betonungs- und Lautpaare
 app/drills.js           neue Sätze zum Hören
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        woher die Wörter kommen, und die Familien
 app/songs.js            die Lieder
 app/app.js              der Motor (aus dem Thai-Kurs), auf Deutsch

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 952 recorded so far.
+For a man: these are the forms a man says. 0 of 968 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1142,3 +1142,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `df06b147f7` | walk | wok | name of l (letter) |  |
 | `5382bf21e9` | Let's talk and walk. | letß tok änd wok. | example for l: Lass uns reden und laufen. |  |
 | `2d1f7e5220` | In one hour. | in wan AU-er. | example for h: In einer Stunde. |  |
+
+## Short texts
+
+| File name | English | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | OU-pen | Schilder in der Stadt: Geöffnet |  |
+| `57130ea5e8` | Closed today | klousd te-DEY | Schilder in der Stadt: Heute geschlossen |  |
+| `f83b6fe3ae` | Exit | EG-sit | Schilder in der Stadt: Ausgang |  |
+| `69358ee70a` | Bathroom | BÄ-thruhm | Schilder in der Stadt: Toilette |  |
+| `2f6c536bc2` | Pharmacy | FAHR-me-ßi | Schilder in der Stadt: Apotheke |  |
+| `9c8df17798` | Hi! Sorry, I'm late. | hai! ßAH-ri, aim leyt. | Ein Freund kommt zu spät: Hallo! Entschuldige, ich bin spät dran. |  |
+| `360a2e003a` | It's raining a lot. | itß REY-ning e laht. | Ein Freund kommt zu spät: Es regnet sehr. |  |
+| `fd60fea6c4` | I'm on the bus. | aim ahn dhe baß. | Ein Freund kommt zu spät: Ich bin im Bus. |  |
+| `ed308b65b6` | I'll be at the cafe in ten minutes. | ail bie ät dhe ke-FEY in ten MI-netß. | Ein Freund kommt zu spät: In zehn Minuten bin ich im Café. |  |
+| `2d4411f0fc` | I'm very hungry! See you soon! | aim VE-ri HAN-gri! ßie juh ßuhn! | Ein Freund kommt zu spät: Ich habe großen Hunger! Bis gleich! |  |
+| `cd26944f98` | One day, Emma went to the market. | wan dey, E-me went tuh dhe MAHR-ket. | Das verlorene Portemonnaie: Eines Tages ging Emma zum Markt. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | ßA-den-li schie ßed, "wer is mai WO-let?" | Das verlorene Portemonnaie: Plötzlich sagte sie: „Wo ist mein Portemonnaie?“ |  |
+| `3866de8d65` | She was very worried. | schie wahs VE-ri WÖR-id. | Das verlorene Portemonnaie: Sie war sehr besorgt. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | e män ßed, "is dhiß jor WO-let?" | Das verlorene Portemonnaie: Ein Mann sagte: „Ist das Ihr Portemonnaie?“ |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "jeß! thänk juh!" ßed E-me. | Das verlorene Portemonnaie: „Ja! Danke!“, sagte Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | in dhe end, schie wahs HÄ-pi. "thänk gahd!" | Das verlorene Portemonnaie: Am Ende war sie glücklich. „Gott sei Dank!“ |  |
